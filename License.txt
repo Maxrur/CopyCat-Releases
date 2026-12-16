@@ -1,0 +1,12 @@
+CopyCat
+Copyright © 2026 Masrur Ahmed. All rights reserved.
+
+CopyCat, its source code, its name and its cat logo were created by
+Masrur Ahmed. No part of this software, its source code or its artwork
+may be copied, modified, redistributed or sold without written
+permission from Masrur Ahmed.
+
+This software is provided "as is", without warranty of any kind,
+express or implied. In no event shall the author be liable for any
+claim, damages or other liability arising from the use of this
+software.
