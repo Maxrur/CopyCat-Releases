@@ -10,6 +10,8 @@
   <a href="https://masrurart.com/tool-copycat.html">Website</a>
 </p>
 
+> **Opening it for the first time?** Apps from outside the App Store can show a warning the first time you open them. On a Mac, go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. This is normal for independent apps, and you only need to do it once. On Windows, click **More info**, then **Run anyway**.
+
 ## What it does on Mac
 
 - **Keeps your last 5 copies** (choose 3 to 10): text, images and files
